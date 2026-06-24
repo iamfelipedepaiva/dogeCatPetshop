@@ -1,0 +1,9 @@
+[build]
+publish = "."
+functions = "netlify/functions"
+
+[dev]
+port = 8888
+
+[build.environment]
+  NODE_VERSION = "18"
